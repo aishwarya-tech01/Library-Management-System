@@ -6,10 +6,10 @@ A robust, enterprise-grade Python backend system featuring complete Role-Based A
 
 ## 🛠️ Tech Stack
 
-* **Backend Engine:** `Python 3.x` with `Flask` (For modular routing, session tracking, and authentication middlewares)
-* **Relational Database Management System:** `SQLite3` (Enforcing strict schema constraints, foreign key mappings, and automated calculations)
-* **Environment Sandboxing:** `venv` (Python Virtual Environments for isolated dependency management)
-* **Frontend UI Matrix:** Modern `HTML5` templates styled with semantic `CSS3` grid systems
+* **Backend Engine:** `Python 3.x` with `Flask` (For modular routing, session tracking, and authentication middlewares).
+* **Relational Database Management System:** `SQLite3` (Enforcing strict schema constraints, foreign key mappings, and automated calculations).
+* **Environment Sandboxing:** `venv` (Python Virtual Environments for isolated dependency management).
+* **Frontend UI Matrix:** Modern `HTML5` templates styled with semantic `CSS3` grid systems.
 
 ---
 
