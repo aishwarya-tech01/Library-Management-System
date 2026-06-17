@@ -1,6 +1,6 @@
 # 📚 Multi-Tenant Role-Based Library Management System
 
-A robust, enterprise-grade Python backend system featuring complete Role-Based Access Control (RBAC) across multiple tenants. The application isolates user spaces into three computational tiers (Super Admin, Librarian, and Student), tracks book inventory, implements transactional borrowing workflows, and programmatically computes live fine frameworks utilizing relational database logic.
+A robust, enterprise-grade Python backend system featuring complete Role-Based Access Control (RBAC) across multiple tenants. The application isolates user spaces into three computational tiers (Super Admin, Librarian, and Student), tracks book inventory, implements transactional borrowing workflows, and programmatically computes live fine frameworks utilizing relational database logic
 
 ---
 
